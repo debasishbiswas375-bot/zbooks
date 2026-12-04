@@ -10,8 +10,8 @@ permissions:
 
 jobs:
   windows:
-        runs-on: windows-2022
-    defaults:
+ runs-on: windows-2022
+ defaults:
       run:
         working-directory: zbooks
     steps:
